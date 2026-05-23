@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<project name="C:\Users\gruso\Desktop\web\web.clpprj">
+ <settings>
+  <PM_URL><![CDATA[http://localhost/C:/Users/gruso/Desktop/web]]></PM_URL>
+  <PM_HOME_URL><![CDATA[http://localhost/C:/Users/gruso/Desktop/web]]></PM_HOME_URL>
+  <PM_LIBS><![CDATA[]]></PM_LIBS>
+  <PM_FTP_CONNECTION><![CDATA[]]></PM_FTP_CONNECTION>
+  <PM_FTP_DIR><![CDATA[]]></PM_FTP_DIR>
+  <PM_FTP_UPLOAD_ON_SAVE><![CDATA[INT:0]]></PM_FTP_UPLOAD_ON_SAVE>
+ </settings>
+ <removed value=";C:\Users\gruso\Desktop\web\NewFile0.html;"/>
+ <added value=""/>
+ <lastopfiles>
+  <lastactivefile name=""/>
+ </lastopfiles>
+ <todoblock/>
+ <dbgurls/>
+ <filescache>
+  <file name="C:\Users\gruso\Desktop\web\web.html" crc="1741197501137"/>
+  <file name="C:\Users\gruso\Desktop\web\index.html" crc="1739407746620"/>
+  <file name="C:\Users\gruso\Desktop\web\contact.html" crc="1739407227964"/>
+  <file name="C:\Users\gruso\Desktop\web\about.html" crc="1739407491538"/>
+ </filescache>
+</project>
